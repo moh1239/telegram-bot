@@ -1,0 +1,1 @@
+worker: python sang_bot.py
